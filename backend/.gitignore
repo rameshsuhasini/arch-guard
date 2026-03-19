@@ -1,0 +1,27 @@
+cd "C:\code\AI Learning Project\ARCH-GUARD\backend"
+echo. > .gitignore
+```
+
+Open it and paste:
+```
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables — never commit these
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
